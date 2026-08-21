@@ -1,0 +1,322 @@
+<title>Detay Erkek Kuaförü</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Barlow:wght@300;400;500;600&display=swap">
+<style>
+  :root{
+    --bg:#111214; --surface:#191B1E; --surface-2:#202327; --line:#2C3035;
+    --red:#C0483C; --red-soft:#DB6155; --steel:#8A939C;
+    --text:#ECEEF0; --muted:#98A0A8; --faint:#666E76;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:"Barlow",-apple-system,Segoe UI,sans-serif;font-weight:300;
+    font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:"Oswald",Impact,sans-serif;font-weight:500;margin:0;
+    text-transform:uppercase;letter-spacing:.03em;line-height:1.1;text-wrap:balance}
+  a{color:var(--red-soft)}
+  .eyebrow{
+    font-family:"Oswald",sans-serif;font-size:.72rem;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--red);display:block;margin-bottom:.9rem;font-weight:400
+  }
+
+  .demo-bar{
+    background:var(--red);color:#fff;text-align:center;font-family:"Oswald",sans-serif;
+    font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;font-weight:400
+  }
+
+  /* hero */
+  header{
+    position:relative;padding:70px 0 58px;border-bottom:1px solid var(--line);
+    background:
+      linear-gradient(180deg, rgba(192,72,60,.10), transparent 55%),
+      repeating-linear-gradient(135deg, transparent 0 22px, rgba(255,255,255,.014) 22px 44px),
+      var(--bg);
+  }
+  .stripe{height:4px;background:linear-gradient(90deg,var(--red) 0 33%,#F2F2F2 33% 66%,#2E5D8A 66%)}
+  header h1{font-size:clamp(2.7rem,8vw,5rem);font-weight:600}
+  header h1 span{display:block;font-size:.36em;letter-spacing:.42em;color:var(--red);
+    font-weight:400;margin-bottom:.5em}
+  .tagline{color:var(--muted);max-width:46ch;margin:20px 0 0;font-size:1.03rem}
+  .hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px;
+    font-family:"Oswald",sans-serif;font-size:.74rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--faint)}
+  .cta{
+    display:inline-block;margin-top:32px;padding:15px 40px;background:var(--red);
+    color:#fff;text-decoration:none;border:none;cursor:pointer;
+    font-family:"Oswald",sans-serif;font-size:.82rem;font-weight:500;
+    letter-spacing:.2em;text-transform:uppercase;transition:background .18s
+  }
+  .cta:hover{background:var(--red-soft)}
+  .cta:focus-visible{outline:2px solid var(--red-soft);outline-offset:3px}
+
+  section{padding:60px 0;border-bottom:1px solid var(--line)}
+  .sec-head{margin-bottom:34px}
+  .sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+  .sec-head p{color:var(--muted);margin:.6rem 0 0;max-width:56ch;font-size:.95rem}
+
+  /* hizmetler */
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;
+    background:var(--line);border:1px solid var(--line)}
+  .svc{background:var(--surface);padding:24px 22px;transition:background .18s}
+  .svc:hover{background:var(--surface-2)}
+  .svc .no{font-family:"Oswald",sans-serif;font-size:.7rem;letter-spacing:.2em;color:var(--red)}
+  .svc h3{font-size:1.2rem;margin:8px 0 8px}
+  .svc p{margin:0;color:var(--muted);font-size:.89rem;line-height:1.55}
+  .svc .fee{margin-top:14px;font-family:"Oswald",sans-serif;font-size:.78rem;
+    letter-spacing:.12em;color:var(--steel);text-transform:uppercase}
+
+  /* galeri */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .shot{
+    aspect-ratio:1;background:var(--surface);border:1px solid var(--line);
+    display:grid;place-items:center;text-align:center;padding:14px
+  }
+  .shot span{font-family:"Oswald",sans-serif;font-size:.72rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--faint)}
+  .gallery-note{margin-top:14px;color:var(--faint);font-size:.82rem}
+
+  /* randevu */
+  #randevu{background:var(--surface)}
+  .booker{max-width:640px}
+  .field{margin-bottom:22px}
+  label{display:block;font-family:"Oswald",sans-serif;font-size:.72rem;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--red);margin-bottom:9px;font-weight:400}
+  select,input[type="text"],input[type="tel"],input[type="date"]{
+    width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);
+    padding:14px 16px;font-family:"Barlow",sans-serif;font-size:.98rem;font-weight:300;
+    border-radius:0;-webkit-appearance:none;appearance:none
+  }
+  select:focus,input:focus{outline:none;border-color:var(--red)}
+  select{background-image:linear-gradient(45deg,transparent 50%,var(--red) 50%),linear-gradient(135deg,var(--red) 50%,transparent 50%);
+    background-position:calc(100% - 21px) 22px,calc(100% - 15px) 22px;background-size:6px 6px,6px 6px;background-repeat:no-repeat}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:560px){.two{grid-template-columns:1fr}}
+
+  .summary{display:flex;gap:26px;flex-wrap:wrap;padding:16px 18px;background:var(--surface-2);
+    border-left:3px solid var(--red);margin-bottom:22px}
+  .summary .lbl{display:block;font-family:"Oswald",sans-serif;font-size:.66rem;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-bottom:2px}
+  .summary b{font-family:"Oswald",sans-serif;font-size:1.15rem;font-weight:400;color:var(--text)}
+
+  .slots{display:flex;flex-wrap:wrap;gap:8px}
+  .slot{background:var(--bg);border:1px solid var(--line);color:var(--text);padding:10px 15px;
+    font-family:"Barlow",sans-serif;font-size:.9rem;cursor:pointer;
+    font-variant-numeric:tabular-nums;transition:.15s}
+  .slot:hover:not(:disabled){border-color:var(--red)}
+  .slot[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff;font-weight:500}
+  .slot:disabled{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+  .slot:focus-visible{outline:2px solid var(--red-soft);outline-offset:2px}
+
+  .barbers{display:flex;gap:10px;flex-wrap:wrap}
+  .barber{background:var(--bg);border:1px solid var(--line);color:var(--text);
+    padding:11px 18px;font-family:"Barlow",sans-serif;font-size:.9rem;cursor:pointer;transition:.15s}
+  .barber[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff;font-weight:500}
+  .barber:hover{border-color:var(--red)}
+  .barber:focus-visible{outline:2px solid var(--red-soft);outline-offset:2px}
+
+  .submit{width:100%;padding:17px}
+  .done{display:none;padding:32px 24px;border:1px solid var(--red);background:var(--surface-2)}
+  .done.on{display:block}
+  .done h3{font-size:1.6rem;color:var(--red-soft);margin-bottom:10px}
+  .done p{color:var(--muted);margin:0;font-size:.95rem}
+
+  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;
+    background:var(--line);border:1px solid var(--line)}
+  .info div{background:var(--bg);padding:22px}
+  .info dt{font-family:"Oswald",sans-serif;font-size:.68rem;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--red);margin-bottom:8px}
+  .info dd{margin:0;font-size:.94rem}
+  .info dd span{color:var(--muted)}
+
+  footer{padding:38px 0 54px;color:var(--faint);font-size:.8rem}
+  footer a{font-family:"Oswald",sans-serif;letter-spacing:.14em;font-size:.74rem;
+    text-transform:uppercase;text-decoration:none;color:var(--muted)}
+</style>
+
+<div class="demo-bar">Örnek sayfa · Detay Erkek Kuaförü için hazırlandı</div>
+<div class="stripe"></div>
+
+<header>
+  <div class="wrap">
+    <h1><span>Ankara</span>Detay<br>Erkek Kuaförü</h1>
+    <p class="tagline">Anatomik saç kesimi, sakal tasarımı ve kişiye özel uygulamalar. Randevunuzu saniyeler içinde alın — telefonda beklemeden.</p>
+    <div class="hero-meta">
+      <span>Anatomik Kesim</span><span>Perma</span><span>Protez Saç</span><span>Cilt Bakımı</span>
+    </div>
+    <button class="cta" onclick="document.getElementById('randevu').scrollIntoView({behavior:'smooth'})">Randevu Al</button>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Hizmetler</span>
+      <h2>Ne Yapıyoruz</h2>
+      <p>Her işlem kişiye özel planlanır; saç tipi ve yüz yapısına göre uygulanır.</p>
+    </div>
+    <div class="services">
+      <div class="svc"><span class="no">01</span><h3>Anatomik Saç Kesimi</h3><p>Yüz hatlarına ve saç dokusuna göre planlanan, uzadıkça formunu koruyan kesim.</p><p class="fee">Fiyat için arayın</p></div>
+      <div class="svc"><span class="no">02</span><h3>Sakal Tasarımı</h3><p>Yüz şekline uygun sakal formu, jilet detay ve bakım uygulaması.</p><p class="fee">Fiyat için arayın</p></div>
+      <div class="svc"><span class="no">03</span><h3>Perma</h3><p>Doğal dalga ve doku kazandıran, saç yapısına uygun perma uygulaması.</p><p class="fee">Fiyat için arayın</p></div>
+      <div class="svc"><span class="no">04</span><h3>Renklendirme</h3><p>Doğal tondan belirgin renk geçişlerine kadar, saç sağlığını koruyan boya.</p><p class="fee">Fiyat için arayın</p></div>
+      <div class="svc"><span class="no">05</span><h3>Protez Saç</h3><p>Kişiye özel hazırlanan, doğal görünümlü protez saç uygulaması ve bakımı.</p><p class="fee">Fiyat için arayın</p></div>
+      <div class="svc"><span class="no">06</span><h3>Cilt Bakımı</h3><p>Erkek cildine özel temizlik ve bakım; kesim sonrası tamamlayıcı uygulama.</p><p class="fee">Fiyat için arayın</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Galeri</span>
+      <h2>İşlerimiz</h2>
+      <p>Instagram'daki çalışmalarınız buraya gelecek — müşteri kesim tarzını görüp öyle randevu alıyor.</p>
+    </div>
+    <div class="gallery">
+      <div class="shot"><span>Naturel Kesim</span></div>
+      <div class="shot"><span>Perma</span></div>
+      <div class="shot"><span>Renklendirme</span></div>
+      <div class="shot"><span>Dokulu Saç</span></div>
+      <div class="shot"><span>Sakal Tasarım</span></div>
+      <div class="shot"><span>Protez Saç</span></div>
+    </div>
+    <p class="gallery-note">Bu alana profilinizdeki öncesi–sonrası fotoğrafları yerleştirilecek.</p>
+  </div>
+</section>
+
+<section id="randevu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Online Randevu</span>
+      <h2>Sıra Beklemeden</h2>
+      <p>Hizmeti ve saati seçin; randevunuz salon takvimine düşsün. Meşgul sinyaline takılan müşteri başka berbere gitmesin.</p>
+    </div>
+
+    <div class="booker">
+      <form id="form">
+        <div class="field">
+          <label for="svc">Hizmet</label>
+          <select id="svc" required>
+            <option value="">Hizmet seçin…</option>
+            <option data-d="40">Anatomik Saç Kesimi</option>
+            <option data-d="30">Sakal Tasarımı</option>
+            <option data-d="60">Saç + Sakal</option>
+            <option data-d="90">Perma</option>
+            <option data-d="75">Renklendirme</option>
+            <option data-d="120">Protez Saç Uygulaması</option>
+            <option data-d="45">Cilt Bakımı</option>
+            <option data-d="90">Damat Tıraşı</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Berber</label>
+          <div class="barbers" id="barbers">
+            <button type="button" class="barber" aria-pressed="true">Fark etmez</button>
+            <button type="button" class="barber" aria-pressed="false">Usta 1</button>
+            <button type="button" class="barber" aria-pressed="false">Usta 2</button>
+          </div>
+        </div>
+
+        <div class="summary" id="sum" hidden>
+          <div><span class="lbl">Hizmet</span><b id="s-name">—</b></div>
+          <div><span class="lbl">Tahmini süre</span><b id="s-dur">—</b></div>
+          <div><span class="lbl">Berber</span><b id="s-bar">Fark etmez</b></div>
+        </div>
+
+        <div class="field">
+          <label for="tarih">Tarih</label>
+          <input type="date" id="tarih" required>
+        </div>
+
+        <div class="field">
+          <label>Saat</label>
+          <div class="slots" id="slots"></div>
+        </div>
+
+        <div class="field two">
+          <div><label for="ad">Ad Soyad</label><input type="text" id="ad" placeholder="Adınız" required></div>
+          <div><label for="tel">Telefon</label><input type="tel" id="tel" placeholder="05xx xxx xx xx" required></div>
+        </div>
+
+        <button type="submit" class="cta submit">Randevuyu Onayla</button>
+      </form>
+
+      <div class="done" id="done">
+        <h3>Randevunuz alındı</h3>
+        <p id="done-txt"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:none">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Bilgi</span><h2>Salon</h2></div>
+    <dl class="info">
+      <div><dt>Randevu</dt><dd>0542 289 98 21<br><span>Online randevu her saat açık</span></dd></div>
+      <div><dt>Çalışma Saatleri</dt><dd>Her gün<br><span>09:00 – 21:00</span></dd></div>
+      <div><dt>Adres</dt><dd>Ankara<br><span>Konum bilgisi eklenecek</span></dd></div>
+      <div><dt>Instagram</dt><dd>@detaykuafor<br><span>Güncel işler ve duyurular</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="https://www.instagram.com/detaykuafor/" target="_blank" rel="noopener">@detaykuafor</a>
+    <p style="margin-top:12px">Detay Erkek Kuaförü · Ankara</p>
+  </div>
+</footer>
+
+<script>
+  var d=new Date(), pad=function(n){return String(n).padStart(2,'0')};
+  var today=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  var tarih=document.getElementById('tarih'); tarih.min=today; tarih.value=today;
+
+  var svc=document.getElementById('svc'), sum=document.getElementById('sum'), berber='Fark etmez';
+  function refresh(){
+    var o=svc.options[svc.selectedIndex];
+    if(!o.value){sum.hidden=true;return}
+    sum.hidden=false;
+    document.getElementById('s-name').textContent=o.text;
+    document.getElementById('s-dur').textContent=o.dataset.d+' dk';
+    document.getElementById('s-bar').textContent=berber;
+  }
+  svc.addEventListener('change',refresh);
+
+  document.querySelectorAll('.barber').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.barber').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true'); berber=b.textContent; refresh();
+    });
+  });
+
+  var saatler=['09:00','10:00','11:00','12:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00'];
+  var dolu=['11:00','16:00'];
+  var box=document.getElementById('slots'), secili=null;
+  saatler.forEach(function(s){
+    var b=document.createElement('button');
+    b.type='button'; b.className='slot'; b.textContent=s; b.setAttribute('aria-pressed','false');
+    if(dolu.indexOf(s)>-1){b.disabled=true; b.title='Dolu'}
+    b.addEventListener('click',function(){
+      box.querySelectorAll('.slot').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true'); secili=s;
+    });
+    box.appendChild(b);
+  });
+
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!secili){alert('Lütfen bir saat seçin.');return}
+    var o=svc.options[svc.selectedIndex], t=tarih.value.split('-');
+    document.getElementById('done-txt').textContent=
+      document.getElementById('ad').value+', '+o.text+' randevunuz '+t[2]+'.'+t[1]+'.'+t[0]+
+      ' saat '+secili+' için ayrıldı ('+berber+'). Onay mesajı telefonunuza gelecek.';
+    this.style.display='none';
+    document.getElementById('done').classList.add('on');
+    document.getElementById('done').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+</script>
